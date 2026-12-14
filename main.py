@@ -97,7 +97,7 @@ async def setup_panel(ctx):
         pass
 
     embed = discord.Embed(
-        title="Test Ghost Control Panel",
+        title="KenzStore Control Panel",
         description="""🛠️ **System Panel | لوحة تحكم السیستم**
 اختر النظام الذي تريد إدارته. ينقح كل زر لوحة أو طلبًا جديدًا. وتبقى اللوحة مكانها.
 
@@ -112,7 +112,7 @@ async def setup_panel(ctx):
         color=0x2b2d31
     )
     embed.set_thumbnail(url="https://i.ibb.co/yBqfbLP5/32d018c8caf137b4d485db7ca94360ae.webp")
-    embed.set_footer(text="Ghost Bot • Ghost System")
+    embed.set_footer(text="Kenz Bot • Kenz System")
 
     await ctx.send(embed=embed, view=StorePanel())
 
